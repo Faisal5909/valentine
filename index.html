@@ -91,9 +91,15 @@
       noButton.style.transform = `translate(${x}px, ${y}px)`;
     });
 
-    yesButton.addEventListener("click", () => {
-      message.style.display = "block";
-    });
+    ["mouseover", "touchstart"].forEach(event => {
+  noButton.addEventListener(event, () => {
+    const x = Math.random() * 300 - 150;
+    const y = Math.random() * 120 - 60;
+    noButton.style.transform = `translate(${x}px, ${y}px)`;
+  });
+});
+
   </script>
 </body>
 </html>
+
